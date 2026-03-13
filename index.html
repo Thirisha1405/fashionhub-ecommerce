@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>FashionHub</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">FashionHub</div>
+
+<nav class="menu">
+
+<a href="#" onclick="filterProducts('all')">All</a>
+<a href="#" onclick="filterProducts('men')">Men</a>
+<a href="#" onclick="filterProducts('women')">Women</a>
+<a href="#" onclick="filterProducts('kids')">Kids</a>
+
+</nav>
+
+<div class="right">
+
+<input type="text" id="searchInput" placeholder="Search..." onkeyup="searchProduct()">
+
+<a href="cart.html">🛒 <span id="cartCount">0</span></a>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<h1>Big Fashion Sale</h1>
+
+<p>Up to 50% OFF</p>
+
+<button onclick="filterProducts('all')">Shop Now</button>
+
+</section>
+
+<div id="products" class="products"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
